@@ -6,8 +6,8 @@ por todas as skills `companify-*` que fazem perguntas ao usuário
 `companify-ceo`, `companify-cpo`, `companify-cto`, `companify-cmo`,
 `companify-cro`, `companify-cfo`, `companify-coo`, `companify-chro`,
 `companify-ameacas`, `companify-board`, `companify-business-plan`,
-`companify-audit`), acionadas individualmente ou em sequência por
-`$companify-builder`. Nenhuma skill mantém um arquivo de progresso próprio e
+`companify-audit`), acionadas individualmente ou em sequência pela
+skill `companify-builder`. Nenhuma skill mantém um arquivo de progresso próprio e
 paralelo a este.
 
 Uma skill cria a linha da própria área na primeira pergunta que fizer e

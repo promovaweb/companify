@@ -45,7 +45,7 @@ três a cinco alternativas concretas mais "outro" em vez de pergunta aberta
    fazer é tão parte da estratégia quanto o que escolhe fazer.
 4. Integrar as análises já produzidas por CPO, CTO, CMO, CRO, CFO, COO, CHRO
    e Ameaças, identificando onde se reforçam e onde geram tensão. Tensões não
-   resolvidas aqui vão para `$companify-board`.
+   resolvidas aqui vão para a skill `companify-board`.
 5. Salvar em `company/strategy.md`: tese empresarial, direção estratégica,
    objetivos, prioridades, foco, alocação de recursos, trade-offs, vantagem
    competitiva, governança e escolhas transversais.

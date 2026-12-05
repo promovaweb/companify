@@ -11,7 +11,7 @@ setup usa Node.js 22 ou posterior e depende somente de módulos nativos.
 Abra o terminal na raiz do projeto que receberá o plano de negócio e execute:
 
 ```bash
-npx skills add promovaweb/companify
+npx skills add promovaweb/companify -a claude-code -a codex -a antigravity-cli -a opencode
 ```
 
 O comando instala o catálogo completo das 18 skills, num destino que varia
@@ -23,7 +23,7 @@ dele:
 
 ```bash
 npx skills add promovaweb/companify --list
-npx skills add promovaweb/companify --agent codex --skill '*' -y --copy
+npx skills add promovaweb/companify --skill companify-cfo -a claude-code -a codex -a antigravity-cli -a opencode -y --copy
 ```
 
 ## Prepare o projeto

@@ -60,10 +60,10 @@ Antes da consolidação executiva:
 ## Esteira completa
 
 ```text
-$companify-builder
+companify-builder
         │
         ▼
-$companify-setup
+companify-setup
         │
         ▼
 Company Context
@@ -71,14 +71,14 @@ Company Context
         ├──────── Brandfy Context
         │
         ▼
-$companify-interview
+companify-interview
         │
         ▼
 Context Gate
         │
-        ├── $companify-market
+        ├── companify-market
         │
-        └── $companify-business-model
+        └── companify-business-model
                 │
                 ▼
          Viability Gate
@@ -93,16 +93,16 @@ Context Gate
       └─────────┴───────────────┴─────────┴─────────┘
                 │
                 ▼
-        $companify-board
+        companify-board
                 │
                 ▼
      Executive Alignment Gate
                 │
                 ▼
-    $companify-business-plan
+    companify-business-plan
                 │
                 ▼
-       $companify-audit
+       companify-audit
                 │
                 ▼
         Business Plan Gate

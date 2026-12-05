@@ -26,26 +26,26 @@ description: Coordena a construção ou revisão completa do plano de negócio. 
 
 ## Esteira
 
-1. Usar `$companify-setup`.
+1. Usar a skill `companify-setup`.
 2. Carregar o contexto Brandfy quando existente (`.brandfy/config.yaml`,
    `brand/strategy.md`, `brand/voice.md`, `brand/manual.md`).
 3. Detectar o estágio da empresa e os documentos já existentes em `company/`.
-4. Conduzir `$companify-interview` quando o Company Context tiver lacuna
+4. Conduzir a skill `companify-interview` quando o Company Context tiver lacuna
    relevante.
 5. Confirmar o **Context Gate**.
-6. Usar `$companify-market` e `$companify-business-model` em paralelo.
+6. Usar as skills `companify-market` e `companify-business-model` em paralelo.
 7. Confirmar o **Viability Gate**.
 8. Acionar os nove especialistas sobre o mesmo Company Context:
-   `$companify-ceo`, `$companify-cpo`, `$companify-cto`, `$companify-cmo`,
-   `$companify-cro`, `$companify-cfo`, `$companify-coo`, `$companify-chro` e
-   `$companify-ameacas`. Eles não dependem sequencialmente uns dos outros, mas
+   as skills `companify-ceo`, `companify-cpo`, `companify-cto`, `companify-cmo`,
+   `companify-cro`, `companify-cfo`, `companify-coo`, `companify-chro` e
+   `companify-ameacas`. Eles não dependem sequencialmente uns dos outros, mas
    cada um lê os artefatos que os demais já publicaram em `company/`.
-9. Usar `$companify-board` para confrontar as análises, resolver conflitos e
+9. Usar a skill `companify-board` para confrontar as análises, resolver conflitos e
    registrar escolhas.
 10. Confirmar o **Executive Alignment Gate**.
-11. Usar `$companify-business-plan` para consolidar `company/business-plan.md`
+11. Usar a skill `companify-business-plan` para consolidar `company/business-plan.md`
     e `company/roadmap.md`.
-12. Usar `$companify-audit`.
+12. Usar a skill `companify-audit`.
 13. Confirmar o **Business Plan Gate** e apresentar os próximos passos.
 
 Ver [gates.md](references/gates.md) para o checklist completo de cada gate e

@@ -10,12 +10,12 @@ description: Conduz um usuário leigo, em linguagem simples e rápida, pelos esp
 - **Plano e progresso:** manter o plano em linguagem de leigo (o que já
   conversamos, o que falta), nunca em termos como "gate" ou "Company
   Context" na conversa com o usuário.
-- **Fontes de verdade:** as mesmas de `$companify-builder`
+- **Fontes de verdade:** as mesmas da skill `companify-builder`
   (`.companify/company-context.md`, artefatos de `company/`,
   `.brandfy/`/`brand/` quando existirem), mais o
   [glossário](references/glossario-simples.md) e o
   [roteiro rápido](references/roteiro-rapido.md) desta skill.
-- **Escopo e idempotência:** rodar `$companify-setup` nos bastidores sem
+- **Escopo e idempotência:** rodar a skill `companify-setup` nos bastidores sem
   pedir permissão passo a passo para criar arquivo; preservar respostas já
   dadas, nunca perguntar de novo algo que o usuário já respondeu.
 - **Validação:** a mesma exigida pelas skills especializadas (fato,
@@ -30,7 +30,7 @@ description: Conduz um usuário leigo, em linguagem simples e rápida, pelos esp
 1. Abrir com uma pergunta única e direta: "Em uma frase, o que sua empresa
    faz ou vai fazer?" Não apresentar a arquitetura do Companify, não citar
    as 17 skills, não perguntar o estágio antes de ouvir a ideia.
-2. Rodar `$companify-setup` silenciosamente assim que houver o nome ou a
+2. Rodar a skill `companify-setup` silenciosamente assim que houver o nome ou a
    ideia da empresa. Só mencionar `.companify/`, `company/` ou nomes de
    arquivo se o usuário perguntar onde as respostas ficam guardadas.
 3. Seguir o [pacote mínimo](references/roteiro-rapido.md#pacote-mínimo-sempre-rodar)
@@ -44,7 +44,7 @@ description: Conduz um usuário leigo, em linguagem simples e rápida, pelos esp
    registrar como premissa ou pendência e seguir. Nunca devolver uma
    pergunta técnica sem tradução (ex.: não perguntar "qual seu ICP?"; em vez
    disso, "quem é o cliente que mais precisa disso?").
-5. Consolidar com `$companify-business-plan` mesmo que o plano fique
+5. Consolidar com a skill `companify-business-plan` mesmo que o plano fique
    enxuto; um plano curto e honesto vale mais que travar a conversa
    esperando informação que o usuário não tem agora.
 6. Oferecer o [pacote de aprofundamento](references/roteiro-rapido.md#pacote-de-aprofundamento-oferecer-não-impor)
@@ -54,7 +54,7 @@ description: Conduz um usuário leigo, em linguagem simples e rápida, pelos esp
    poucas pendências, um próximo passo desta semana.
 
 Se o usuário pedir explicitamente para "ver tudo", "fazer completo" ou
-"passar por todos os especialistas", encaminhar para `$companify-builder`
+"passar por todos os especialistas", encaminhar para a skill `companify-builder`
 em vez de continuar aqui: essa skill existe para o caminho rápido, não para
 substituir a esteira completa quando ela é o que a pessoa realmente quer.
 

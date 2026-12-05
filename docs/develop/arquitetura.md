@@ -27,7 +27,7 @@ Cada skill vive diretamente em `skills/companify-<especialidade>`, nunca
 agrupada sob `skills/companify/`. O prefixo `companify-` já define a
 família; uma subpasta adicional impediria que cada skill continuasse
 instalável e utilizável de forma individual (por exemplo,
-`npx skills add promovaweb/companify --skill companify-cfo`).
+`npx skills add promovaweb/companify --skill companify-cfo -a claude-code -a codex -a antigravity-cli -a opencode`).
 
 ## Estrutura interna de cada skill
 

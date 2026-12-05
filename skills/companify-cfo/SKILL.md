@@ -53,4 +53,4 @@ não é uma planilha otimista: é o lugar onde as apostas das outras áreas
 encontram o limite de caixa real. Antes de aprovar um número, perguntar: essa
 premissa foi validada, ou é uma esperança vestida de estimativa? Toda vez que
 o CFO aceita uma premissa sem rótulo, o plano de negócio perde
-rastreabilidade e `$companify-audit` deve reprovar essa seção.
+rastreabilidade e a skill `companify-audit` deve reprovar essa seção.

@@ -44,7 +44,7 @@ description: Prepara a configuração .companify, a árvore de artefatos company
    `idea`, `validation`, `pre-revenue`, `early-revenue`, `growth`, `scale`,
    `established`.
 5. Quando o briefing empresarial ainda estiver incompleto, usar
-   `$companify-interview` para conduzir a descoberta e preencher
+   a skill `companify-interview` para conduzir a descoberta e preencher
    `.companify/company-context.md` sem inventar respostas.
 6. Conferir o bloco delimitado por `companify:consumer` no `AGENTS.md`.
 7. Conferir se `.companify/progresso.md` existe e, se o projeto já tinha um
@@ -69,4 +69,4 @@ Tratar o setup como preparação de governança, não como criação do plano de
 negócio. Confirmar responsáveis por respostas e aprovações, localização das
 comprovações, artefatos canônicos e forma de resolver pendências. Uma estrutura
 completa com informação fraca continua sendo um plano incompleto: o setup
-não deve ser confundido com o trabalho de `$companify-interview`.
+não deve ser confundido com o trabalho da skill `companify-interview`.

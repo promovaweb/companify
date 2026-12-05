@@ -53,8 +53,8 @@ description: Conduz a descoberta empresarial progressiva. Use para preencher lac
    tentar respondê-las genericamente.
 
 Nunca invente uma resposta para "completar" o Company Context. Um campo sem
-informação permanece em branco com a pergunta registrada: o Context Gate de
-`$companify-builder` depende dessa honestidade para decidir se a esteira pode
+informação permanece em branco com a pergunta registrada: o Context Gate da
+skill `companify-builder` depende dessa honestidade para decidir se a esteira pode
 avançar.
 
 ## Raciocínio do especialista

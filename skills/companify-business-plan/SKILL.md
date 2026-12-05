@@ -35,7 +35,7 @@ description: Consolida o plano de negócio como narrativa coerente. Use depois d
    horizontes definidos no outline.
 4. Escrever o plano de 90 dias (objetivo → iniciativa → experimento →
    métrica → responsável → prazo, separado em dias 1–30, 31–60, 61–90),
-   priorizando com `$companify-ceo` e `$companify-board` para evitar dezenas
+   priorizando com as skills `companify-ceo` e `companify-board` para evitar dezenas
    de iniciativas simultâneas.
 5. Listar premissas críticas, experimentos recomendados e escolhas
    pendentes, puxando diretamente de `.companify/assumptions.md` e
@@ -49,6 +49,6 @@ description: Consolida o plano de negócio como narrativa coerente. Use depois d
 O plano de negócio não é um PDF estático: é uma fotografia datada de um
 raciocínio vivo. A consolidação testa se produto, mercado, marketing,
 tecnologia, finanças e operação contam a mesma história; quando não contam,
-o trabalho aqui é expor a divergência para `$companify-board`, não escondê-la
+o trabalho aqui é expor a divergência para a skill `companify-board`, não escondê-la
 suavizando a linguagem. Evitar dezenas de iniciativas simultâneas no plano de
 90 dias: um plano que tenta tudo não prioriza nada.

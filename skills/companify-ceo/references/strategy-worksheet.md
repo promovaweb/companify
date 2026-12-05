@@ -46,4 +46,4 @@
 
 - [ ] Cada pergunta fundamental tem resposta escrita, não uma frase de efeito.
 - [ ] Pelo menos um trade-off explícito está registrado (o que a empresa recusa fazer).
-- [ ] Toda tensão entre áreas identificada foi encaminhada a `$companify-board` ou resolvida com justificativa registrada.
+- [ ] Toda tensão entre áreas identificada foi encaminhada a a skill `companify-board` ou resolvida com justificativa registrada.

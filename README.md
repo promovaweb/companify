@@ -79,7 +79,7 @@ Requisitos: Node.js 22 ou posterior e um projeto acessível ao agente. Abra o
 terminal na raiz do projeto que vai receber o plano de negócio:
 
 ```bash
-npx skills add promovaweb/companify
+npx skills add promovaweb/companify -a claude-code -a codex -a antigravity-cli -a opencode
 ```
 
 O comando instala as 18 skills e registra origem, caminho e hash em
@@ -89,10 +89,10 @@ O comando instala as 18 skills e registra origem, caminho e hash em
 npx skills add promovaweb/companify --list
 ```
 
-Para instalar uma parte dele, escolha o agente e as skills:
+Para instalar uma parte dele, escolha as skills e os agentes:
 
 ```bash
-npx skills add promovaweb/companify --agent codex --skill '*' -y --copy
+npx skills add promovaweb/companify --skill companify-cfo -a claude-code -a codex -a antigravity-cli -a opencode -y --copy
 ```
 
 O Companify é uma biblioteca de skills, não um pacote publicado no npm. A
