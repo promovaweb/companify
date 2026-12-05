@@ -4,6 +4,8 @@ Todas as mudanças relevantes deste projeto são documentadas neste arquivo.
 
 ## [Unreleased]
 
+## [0.3.4] - 2026-12-05
+
 - Liga cada skill de `skills/` em `.agents/skills/` e `.claude/skills/` por links relativos, para que o repositório tenha as skills no Claude Code, no Codex e no Antigravity (`agy`).
 - Troca as chamadas `$skill` das skills e do `AGENTS.md` por "use a skill `<nome>`", forma que vale nos três agentes.
 - Os comandos `npx skills add` do README e do guia listam `-a claude-code -a codex -a antigravity-cli -a opencode`.

@@ -1,31 +1,20 @@
 {
   "schema_version": 1,
-  "version": "0.3.3",
-  "edition": "v0.3.3",
-  "generated_at": "2026-11-23T01:50:17.495635Z",
-  "source_sha256": "3222a28300efca7a1df4a43c14e7c8b32d5aee99f7b7859bfef7cdc19998af52",
+  "version": "0.3.4",
+  "edition": "v0.3.4",
+  "generated_at": "2026-12-05T12:44:45.426843Z",
+  "source_sha256": "4d83712c047bb077f49052962456ef4cfbd4d70a6959cf8367ad60fcb4bcb7d8",
   "sources": [
-    ".ebook/build-ebook.sh",
-    ".ebook/epub.css",
-    ".ebook/external-links.lua",
-    ".ebook/fonts/OFL-Inter.txt",
-    ".ebook/fonts/OFL-Manrope.txt",
-    ".ebook/fonts/inter-latin.woff2",
-    ".ebook/fonts/manrope-latin.woff2",
-    ".ebook/metadata.yaml",
-    ".ebook/pdf.css",
-    ".ebook/template.html",
     "brand/logo/png/icon-192w.png",
-    "docs/README.md",
-    "docs/develop/README.md",
     "docs/develop/arquitetura.md",
     "docs/develop/artefatos.md",
     "docs/develop/contrato-das-skills.md",
     "docs/develop/contribuicao.md",
+    "docs/develop/README.md",
     "docs/develop/testes.md",
     "docs/reading-order.txt",
+    "docs/README.md",
     "docs/specification.md",
-    "docs/user/README.md",
     "docs/user/auditoria.md",
     "docs/user/board-e-escolhas.md",
     "docs/user/conceitos.md",
@@ -34,18 +23,29 @@
     "docs/user/instalacao.md",
     "docs/user/plano-de-negocio.md",
     "docs/user/primeiro-plano.md",
+    "docs/user/README.md",
     "docs/user/relacao-com-brandfy.md",
     "docs/user/solucao-de-problemas.md",
-    "ebooks/VERSION"
+    ".ebook/build-ebook.sh",
+    ".ebook/epub.css",
+    ".ebook/external-links.lua",
+    ".ebook/fonts/inter-latin.woff2",
+    ".ebook/fonts/manrope-latin.woff2",
+    ".ebook/fonts/OFL-Inter.txt",
+    ".ebook/fonts/OFL-Manrope.txt",
+    ".ebook/metadata.yaml",
+    ".ebook/pdf.css",
+    "ebooks/VERSION",
+    ".ebook/template.html"
   ],
   "artifacts": {
     "pdf": {
-      "file": "Companify-Documentacao-Completa-v0.3.3.pdf",
-      "sha256": "9e0f3fd5e633bae8a66b5e5dc91dc7adafdbe8c859211f64367734b94e0f00bd"
+      "file": "Companify-Documentacao-Completa-v0.3.4.pdf",
+      "sha256": "09e87520eaf51915570f83ac8305b313e9ba6e1841987fb7ce6cb108811a19f3"
     },
     "epub": {
-      "file": "Companify-Documentacao-Completa-v0.3.3.epub",
-      "sha256": "d55a7852b78a0de800768af9e30ad86494455ca2fa0460fa5b808da98c2ec3b3"
+      "file": "Companify-Documentacao-Completa-v0.3.4.epub",
+      "sha256": "098efc08f9a5a6a541d3ad36c5de3c13bb83bcfb872f3c96dc20bbaf4eada882"
     }
   }
 }
