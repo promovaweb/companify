@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "0.3.4",
-  "edition": "v0.3.4",
-  "generated_at": "2026-12-05T12:44:45.426843Z",
-  "source_sha256": "4d83712c047bb077f49052962456ef4cfbd4d70a6959cf8367ad60fcb4bcb7d8",
+  "version": "0.3.5",
+  "edition": "v0.3.5",
+  "generated_at": "2026-12-31T20:18:14.092642Z",
+  "source_sha256": "ad224514f3915c570af4f940f407e856ac3e386e44f9c96dfdf079bf888e38d9",
   "sources": [
     "brand/logo/png/icon-192w.png",
     "docs/develop/arquitetura.md",
@@ -40,12 +40,12 @@
   ],
   "artifacts": {
     "pdf": {
-      "file": "Companify-Documentacao-Completa-v0.3.4.pdf",
-      "sha256": "09e87520eaf51915570f83ac8305b313e9ba6e1841987fb7ce6cb108811a19f3"
+      "file": "Companify-Documentacao-Completa-v0.3.5.pdf",
+      "sha256": "16f3216784ce15efcb0695c88b991040afcb50cc2eb0ee152aa2b3ad5b486fc8"
     },
     "epub": {
-      "file": "Companify-Documentacao-Completa-v0.3.4.epub",
-      "sha256": "098efc08f9a5a6a541d3ad36c5de3c13bb83bcfb872f3c96dc20bbaf4eada882"
+      "file": "Companify-Documentacao-Completa-v0.3.5.epub",
+      "sha256": "afd9335ce9dbc83b5cbc3b1b6c2ed4e48dd384eecd78f4702f6bb6399478b7be"
     }
   }
 }
